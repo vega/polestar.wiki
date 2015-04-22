@@ -12,6 +12,5 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 
 Also feel free to take a look at contribute pages of relevant projects. 
 - [Vegalite: Contribute](https://github.com/uwdata/vegalite/wiki/Contribute)
-<!--- [PoleStar: Contribute](https://github.com/uwdata/polestar/wiki/Contribute)-->
 - [Voyager: Contribute](https://github.com/uwdata/voyager/wiki/Contribute)
 - [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
