@@ -3,7 +3,7 @@ Interested in helping to improve PoleStar?
 Here are some ways to contribute. 
 
 - Find a bug? Report it as [an issue](https://github.com/uwdata/polestar/issues) on GitHub. 
-Please search for an issues first to avoid duplication and 
+Please search for it first to avoid duplication.  If your bug is a new issue, please 
 include sufficient details that others can reproduce the bug.
 
 - Fix [bugs](https://github.com/uwdata/polestar/labels/bugs) and add new features to PoleStar.  
