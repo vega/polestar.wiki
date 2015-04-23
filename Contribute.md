@@ -20,10 +20,24 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 - implement better univariate summary, possibly with histograms 
 ([#144](https://github.com/uwdata/polestar/issues/144))
 
-- dataset loader (https://github.com/uwdata/polestar/issues/241)
+- dataset loader ([#241](https://github.com/uwdata/polestar/issues/241))
 - persistent storage for sharing uploaded data 
-- extend schema viewer
-- extend bookmark views
+- extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
+
+- UI & Back-end for Data Transformation
+  - Filter
+    - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
+    - Add more complex filter UI
+  - Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
+  - More Complex UI for Data Transformation (depending on vegalite’s 
+  - In-memory Data Management Layer
+  - Data Management Server
+
+- Provenance & History
+  - extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
+  - allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
+  - add history view 
+  
 - export to lyra feature 
 
 ## Automatic Presentation
