@@ -9,6 +9,25 @@ include sufficient details that others can reproduce the bug.
 - Fix [bugs](https://github.com/uwdata/polestar/labels/bugs) and add new features to PoleStar.  
 There are a number of issues that we have labeled as [help-wanted issues](https://github.com/uwdata/polestar/issues?q=is%3Aopen+label%3A%22help+wanted%22) that could benefit from your help!
 
+- If you have time for a small, self-contained project or need an idea for a class project at school, we also list a number of self-contained project ideas below.
+
+- If you have any questions, please feel free to post a question in our [discussion group](https://groups.google.com/forum/#!forum/vegalite).
+
+## Common Interface for PoleStar and Voyager and other Vega/Vegalite applications.
+
+- implement raw data viewer
+- implement better univariate summary, possibly with histograms
+- dataset loader
+- persistent storage for sharing uploaded data 
+- extend schema viewer
+- extend bookmark views
+- export to lyra feature 
+
+## Automatic Presentation
+
+- *** Utilizing Compass to 
+
+## Relevant Projects. 
 
 Also feel free to take a look at contribute pages of relevant projects. 
 - [Vegalite: Contribute](https://github.com/uwdata/vegalite/wiki/Contribute)
