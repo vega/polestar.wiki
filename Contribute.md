@@ -16,8 +16,11 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 ## Common Interface for PoleStar and Voyager and other Vega/Vegalite applications.
 
 - implement raw data viewer
-- implement better univariate summary, possibly with histograms
-- dataset loader
+
+- implement better univariate summary, possibly with histograms 
+([#144](https://github.com/uwdata/polestar/issues/144))
+
+- dataset loader (https://github.com/uwdata/polestar/issues/241)
 - persistent storage for sharing uploaded data 
 - extend schema viewer
 - extend bookmark views
