@@ -38,7 +38,7 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
   - allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
   - add history view 
   
-- export to lyra feature 
+- export to lyra feature ([#7](https://github.com/uwdata/polestar/issues/7))
 
 ## Automatic Presentation
 
