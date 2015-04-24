@@ -44,7 +44,10 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 
 ## Automatic Presentation
 
-- *** Utilizing Compass to 
+- Utilize and extend Compass to implement automatic presentation similar to [Tableau’s Show Me](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4376133).
+  - add field to sheet
+  - alternative chart types
+  - (even better than Show Me) alternative charts with thumbnails
 
 ## Relevant Projects. 
 
