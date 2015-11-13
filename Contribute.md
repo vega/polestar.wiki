@@ -22,7 +22,6 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 - implement better univariate summary, possibly with histograms 
 ([#144](https://github.com/uwdata/polestar/issues/144))
 
-- dataset loader ([#241](https://github.com/uwdata/polestar/issues/241))
 - persistent storage for sharing uploaded data 
 - extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
 
