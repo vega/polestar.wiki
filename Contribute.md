@@ -20,6 +20,6 @@ Please see [Voyager's Contribute page](https://github.com/uwdata/voyager/wiki/Co
 ## Relevant Projects. 
 
 Also feel free to take a look at contribute pages of relevant projects. 
-- [Vegalite: Contribute](https://github.com/uwdata/vegalite/wiki/Contribute)
+- [Vega-Lite: Contribute](https://github.com/uwdata/vegalite/wiki/Contribute)
 - [Voyager: Contribute](https://github.com/uwdata/voyager/wiki/Contribute)
 - [Compass: Contribute](https://github.com/uwdata/compass/wiki/Contribute)
