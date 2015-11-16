@@ -17,36 +17,7 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 
 ## Common Interface for PoleStar and Voyager and other Vega/Vegalite applications.
 
-- implement raw data viewer
-
-- implement better univariate summary, possibly with histograms 
-([#144](https://github.com/uwdata/polestar/issues/144))
-
-- persistent storage for sharing uploaded data 
-- extend schema viewer e.g., allow organizing fields into group, manual ordering ([#261](https://github.com/uwdata/polestar/issues/261))
-
-- UI & Back-end for Data Transformation
-  - Filter
-    - Quick Filter/Dynamic Query UI ([#2](https://github.com/uwdata/polestar/issues/2))
-    - Add more complex filter UI
-  - Sorting ([#113](https://github.com/uwdata/polestar/issues/113))
-  - More Complex UI for Data Transformation (depending on vegalite’s 
-  - In-memory Data Management Layer
-  - Data Management Server
-
-- Provenance & History
-  - extend bookmark views ([#263](https://github.com/uwdata/polestar/issues/263))
-  - allow annotating visualizations ([#199](https://github.com/uwdata/polestar/issues/199))
-  - add history view 
-  
-- export to lyra feature ([#7](https://github.com/uwdata/polestar/issues/7))
-
-## Automatic Presentation
-
-- Utilize and extend Compass to implement automatic presentation similar to [Tableau’s Show Me](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4376133).
-  - add field to sheet
-  - alternative chart types
-  - (even better than Show Me) alternative charts with thumbnails
+Please see [Voyager's Contribute page](https://github.com/uwdata/voyager/wiki/Contribute)
 
 ## Relevant Projects. 
 
