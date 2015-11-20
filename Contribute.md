@@ -17,6 +17,9 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 
 Please see [Voyager's Contribute page](https://github.com/uwdata/voyager/wiki/Contribute)
 
+## PoleStar specific features
+- 
+
 ## Relevant Projects. 
 
 Also feel free to take a look at contribute pages of relevant projects. 
