@@ -18,7 +18,7 @@ There are a number of issues that we have labeled as [help-wanted issues](https:
 Please see [Voyager's Contribute page](https://github.com/uwdata/voyager/wiki/Contribute)
 
 ## PoleStar specific features
-- 
+- Make Schema List a drop target for removing field  [#250](https://github.com/vega/polestar/issues/250)
 
 ## Relevant Projects. 
 
